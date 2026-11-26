@@ -1,0 +1,15 @@
+**FreeRPG Reborn**
+
+* [Home](Home)
+* [Weapon Skills](Weapon-Skills)
+* [Parties](Parties)
+* [Repair and Salvage Stations](Repair-and-Salvage-Stations)
+* [Daily Quests](Daily-Quests)
+* [Building](Building)
+* [Aeronautics](Aeronautics)
+* [Elite Mobs and the Blood Moon](Elite-Mobs-and-the-Blood-Moon)
+* [World Events](World-Events)
+* [Configuration Files](Configuration-Files)
+* [Getting Started](Getting-Started)
+* [Language Support](Language-Support)
+* [Commands and Permissions](Commands-and-Permissions)
