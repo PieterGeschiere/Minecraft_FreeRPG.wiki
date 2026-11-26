@@ -18,3 +18,25 @@ Building never gives you items, drops or free blocks. The game remembers who pla
 protected). Blocks moved by pistons lose their protection. Numbers are in `perkConfig.yml` (perks and reach)
 and `advancedConfig.yml` under `building:` (exp, limits). The skill can be turned off with `building.skillAllowed`
 in `config.yml`. Permission: `freeRPG.buildingEXP`.
+
+## Skill tree
+
+These are the default values. Server owners can change them in `perkConfig.yml`.
+
+## Passives
+
+Passives are upgraded with passive tokens (you earn 1 per level). Each upgrade is a small increase.
+
+| Passive | What it does |
+|---|---|
+| **Builder's Reach** | Increases block interaction range by 0.01 blocks per level (max +3) |
+
+## Perks
+
+Perks are unlocked in the skill tree with skill tokens (you earn 1 per 100 levels). Some can be upgraded to higher levels.
+
+| Perk | What it does |
+|---|---|
+| **Weatherproof** | Your placed blocks have a +20% chance per level to survive burning (fire, lava, lightning) |
+| **Fortified Blocks** | Your placed blocks have a +10% chance per level to survive creeper and TNT explosions |
+| **Demolition Expert** | Blocks you placed break 25% faster and tools lose 50% less durability breaking them |
